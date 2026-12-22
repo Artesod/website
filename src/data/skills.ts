@@ -61,7 +61,6 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Linux', icon: 'devicon:linux' },
       { name: 'Postman', icon: 'devicon:postman' },
       { name: 'OpenAI', icon: 'simple-icons:openai' },
-      { name: 'Chart.js', icon: 'devicon:chartjs' },
       { name: 'Vite', icon: 'devicon:vitejs' },
       { name: 'Unity', icon: 'devicon:unity' },
     ],

@@ -40,5 +40,5 @@ export const profile = {
     { label: 'Basketball', icon: 'mdi:basketball' },
     { label: 'Trying New Food Spots', icon: 'mdi:silverware-fork-knife' },
   ],
-  currentlyBuilding: 'Rebel Budget — an AI-powered personal finance app with conversational analytics.',
+  currentlyBuilding: 'Rebel Budget — a budgeting app with a pocket pet and an AI assistant that logs expenses from chat.',
 } as const
